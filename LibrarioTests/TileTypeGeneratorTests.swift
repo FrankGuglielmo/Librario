@@ -12,72 +12,65 @@ import XCTest
 final class TileTypeGeneratorTests: XCTestCase {
     
     var generator: TileTypeGenerator!
+    var performanceEvaluator: PerformanceEvaluator!
 
     override func setUp() {
         super.setUp()
-        generator = TileTypeGenerator()
+        performanceEvaluator = PerformanceEvaluator()
+        generator = TileTypeGenerator(performanceEvaluator: performanceEvaluator)
     }
 
     override func tearDown() {
         generator = nil
+        performanceEvaluator = nil
         super.tearDown()
     }
 
     func testGreenTileGenerationWithHighScoreAndLongWord() {
-        let tiles = generator.generateTileTypes(word: "swift", points: 600, level: 10, shortWordStreak: 1, tilesToGenerate: 5)
-        XCTAssertEqual(tiles.first, .green, "Expected the first tile to be green when word length >= 4 and points >= 500.")
+        let tiles = generator.generateTileTypes(word: "swift", points: 600, level: 10, tilesToGenerate: 5)
+        XCTAssertTrue(tiles.contains(.green), "Expected a green tile when word length >= 4 and points >= 500.")
     }
 
     func testNoGreenTileForShortWordAndLowScore() {
-        let tiles = generator.generateTileTypes(word: "cat", points: 300, level: 10, shortWordStreak: 1, tilesToGenerate: 5)
-        XCTAssertNotEqual(tiles.first, .green, "Expected no green tile for short word with low score.")
+        let tiles = generator.generateTileTypes(word: "cat", points: 300, level: 10, tilesToGenerate: 5)
+        XCTAssertFalse(tiles.contains(.green), "Expected no green tile for a short word with a low score.")
     }
 
-    func testFireTileGenerationAtHighLevelAndHighStreak() {
-        let tiles = generator.generateTileTypes(word: "swift", points: 400, level: 60, shortWordStreak: 10, tilesToGenerate: 5)
-        XCTAssertTrue(tiles.contains(.fire), "Expected at least one fire tile at high level with high short word streak.")
+    func testHotStreakIncreasesFireTileProbability() {
+        performanceEvaluator.hotStreakCounter = performanceEvaluator.hotStreakThreshold
+
+        _ = generator.generateTileTypes(word: "cat", points: 400, level: 60, tilesToGenerate: 5)
+
+        XCTAssertEqual(generator.fireTileProbabilities.first ?? -1, 0.75, accuracy: 0.000_001)
     }
 
-    func testNoFireTileGenerationAtLowLevelAndLowStreak() {
-        let tiles = generator.generateTileTypes(word: "swift", points: 400, level: 10, shortWordStreak: 1, tilesToGenerate: 5)
-        XCTAssertFalse(tiles.contains(.fire), "Expected no fire tile at low level and low short word streak.")
+    func testLowLevelUsesBaseFireTileProbability() {
+        _ = generator.generateTileTypes(word: "cat", points: 400, level: 10, tilesToGenerate: 5)
+
+        XCTAssertEqual(generator.fireTileProbabilities.reduce(0, +), 1.0 / 3.0, accuracy: 0.000_001)
     }
 
     func testTileDistributionWithEqualChances() {
-        let tiles = generator.generateTileTypes(word: "game", points: 500, level: 30, shortWordStreak: 5, tilesToGenerate: 10)
+        let tiles = generator.generateTileTypes(word: "game", points: 500, level: 30, tilesToGenerate: 10)
         XCTAssertEqual(tiles.count, 10, "Expected to generate exactly 10 tiles.")
     }
 
     func testLowProbabilityScenarios() {
-        let tiles = generator.generateTileTypes(word: "cat", points: 200, level: 1, shortWordStreak: 1, tilesToGenerate: 5)
-        XCTAssertTrue(tiles.allSatisfy { $0 == .regular }, "Expected only regular tiles in low probability scenarios.")
+        _ = generator.generateTileTypes(word: "cat", points: 200, level: 1, tilesToGenerate: 5)
+
+        XCTAssertTrue(generator.greenTileProbabilities.allSatisfy { $0 == 0 })
+        XCTAssertEqual(generator.fireTileProbabilities.reduce(0, +), 1.0 / 30.0, accuracy: 0.000_001)
     }
 
     func testEdgeCaseForExactTileGeneration() {
-        let tiles = generator.generateTileTypes(word: "swift", points: 600, level: 100, shortWordStreak: 20, tilesToGenerate: 1)
+        let tiles = generator.generateTileTypes(word: "swift", points: 600, level: 100, tilesToGenerate: 1)
         XCTAssertEqual(tiles.count, 1, "Expected exactly 1 tile to be generated.")
     }
 
     func testExactProbabilityDistribution() {
-        let tiles = generator.generateTileTypes(word: "swift", points: 600, level: 50, shortWordStreak: 2, tilesToGenerate: 3)
+        let tiles = generator.generateTileTypes(word: "swift", points: 600, level: 50, tilesToGenerate: 3)
         XCTAssertEqual(tiles.count, 3, "Expected exactly 3 tiles to be generated.")
-    }
-    
-    // Helper function to check max consecutive tiles
-    private func maxConsecutiveTiles(of type: TileType, in tiles: [TileType]) -> Int {
-        var maxCount = 0
-        var currentCount = 0
-        
-        for tile in tiles {
-            if tile == type {
-                currentCount += 1
-                maxCount = max(maxCount, currentCount)
-            } else {
-                currentCount = 0
-            }
-        }
-        
-        return maxCount
+        XCTAssertEqual(generator.greenTileProbabilities.count, 3)
+        XCTAssertEqual(generator.fireTileProbabilities.count, 3)
     }
 }
-

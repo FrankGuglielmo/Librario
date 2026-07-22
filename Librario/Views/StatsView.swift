@@ -207,7 +207,7 @@ struct StatsView: View {
             
             // Initialize the Game Center dashboard view controller
             let gameCenterVC = GKGameCenterViewController(state: .leaderboards)
-            gameCenterVC.gameCenterDelegate = rootVC as? GKGameCenterControllerDelegate
+            gameCenterVC.gameCenterDelegate = rootVC
             
             // Present the Game Center dashboard
             rootVC.present(gameCenterVC, animated: true, completion: nil)

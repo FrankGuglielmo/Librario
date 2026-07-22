@@ -8,7 +8,7 @@
 import SwiftUI
 
 // Extension to make Color Codable
-extension Color: Codable {
+extension Color: @retroactive Codable {
     enum CodingKeys: String, CodingKey {
         case red, green, blue, alpha
     }

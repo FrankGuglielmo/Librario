@@ -30,7 +30,6 @@
 		7B358FC22C72C8630041FBA9 /* GameStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B358FC12C72C8630041FBA9 /* GameStatusView.swift */; };
 		7B358FC62C72C8B30041FBA9 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B358FC52C72C8B30041FBA9 /* GameView.swift */; };
 		7B358FC82C73011D0041FBA9 /* WordChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B358FC72C73011D0041FBA9 /* WordChecker.swift */; };
-		7B358FD62C73D9740041FBA9 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 7B358FD52C73D9740041FBA9 /* .gitignore */; };
 		7B358FDA2C77DFDD0041FBA9 /* DictionaryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B358FD92C77DFDD0041FBA9 /* DictionaryManager.swift */; };
 		7B4057C02D792353009E1D0F /* PerformanceDebugView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4057BF2D792353009E1D0F /* PerformanceDebugView.swift */; };
 		7B4057C42D792B9D009E1D0F /* NotifcationNames.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B4057C32D792B9D009E1D0F /* NotifcationNames.swift */; };
@@ -67,7 +66,6 @@
 		7B7822852C9A65B800040F44 /* TextBubbleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B7822842C9A65B800040F44 /* TextBubbleView.swift */; };
 		7B7822872C9A9ACA00040F44 /* valid_words.json in Resources */ = {isa = PBXBuildFile; fileRef = 7B7822862C9A9ACA00040F44 /* valid_words.json */; };
 		7B83DEEA2C90F8C7008ACBF9 /* TipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B83DEE92C90F8C7008ACBF9 /* TipView.swift */; };
-		7B8D1CD02C8E4FD9001D2231 /* tile_click.wav in Resources */ = {isa = PBXBuildFile; fileRef = 7B8D1CCF2C8E4FD9001D2231 /* tile_click.wav */; };
 		7B8D1CD22C8E53BA001D2231 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B8D1CD12C8E53BA001D2231 /* Settings.swift */; };
 		7B8D1CD42C8E548D001D2231 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B8D1CD32C8E548D001D2231 /* AudioManager.swift */; };
 		7B8D1CD62C8E8786001D2231 /* GameOverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B8D1CD52C8E8786001D2231 /* GameOverView.swift */; };
@@ -82,7 +80,6 @@
 		7B9ECEED2C7912CA00FB87D2 /* TileTypeGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B9ECEEC2C7912CA00FB87D2 /* TileTypeGeneratorTests.swift */; };
 		7B9F77D42C69A21E000A3CEE /* LibrarioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B9F77D32C69A21E000A3CEE /* LibrarioApp.swift */; };
 		7B9F77DA2C69A21F000A3CEE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7B9F77D92C69A21F000A3CEE /* Assets.xcassets */; };
-		7B9F77DD2C69A21F000A3CEE /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7B9F77DC2C69A21F000A3CEE /* Preview Assets.xcassets */; };
 		7B9F77E72C69A21F000A3CEE /* LibrarioTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B9F77E62C69A21F000A3CEE /* LibrarioTests.swift */; };
 		7B9F77F12C69A21F000A3CEE /* LibrarioUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B9F77F02C69A21F000A3CEE /* LibrarioUITests.swift */; };
 		7B9F77F32C69A21F000A3CEE /* LibrarioUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B9F77F22C69A21F000A3CEE /* LibrarioUITestsLaunchTests.swift */; };
@@ -98,9 +95,12 @@
 		7BE0CF2A2C6F0CBC00B272FE /* UserData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BE0CF292C6F0CBC00B272FE /* UserData.swift */; };
 		7BE831FA2CAF69E600161EE6 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BE831F92CAF69E600161EE6 /* HomeView.swift */; };
 		7BF856632D7F918400E9D06C /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7BF856622D7F918400E9D06C /* StoreKit.framework */; };
-		7BF856662D7F923A00E9D06C /* Products.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 7BF856652D7F923A00E9D06C /* Products.storekit */; };
 		7BF856672D7F923A00E9D06C /* Products.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 7BF856652D7F923A00E9D06C /* Products.storekit */; };
 		7BF856682D7F923A00E9D06C /* Products.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 7BF856652D7F923A00E9D06C /* Products.storekit */; };
+		A10000012E00000100000001 /* ExtraLifePopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000022E00000100000001 /* ExtraLifePopupView.swift */; };
+		A10000032E00000100000001 /* WildcardConfirmationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000042E00000100000001 /* WildcardConfirmationView.swift */; };
+		A10000052E00000100000001 /* WildcardPopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000062E00000100000001 /* WildcardPopupView.swift */; };
+		A10000072E00000100000001 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A10000082E00000100000001 /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -181,7 +181,6 @@
 		7B7822842C9A65B800040F44 /* TextBubbleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextBubbleView.swift; sourceTree = "<group>"; };
 		7B7822862C9A9ACA00040F44 /* valid_words.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = valid_words.json; sourceTree = "<group>"; };
 		7B83DEE92C90F8C7008ACBF9 /* TipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipView.swift; sourceTree = "<group>"; };
-		7B8D1CCF2C8E4FD9001D2231 /* tile_click.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = tile_click.wav; path = "../../../../Downloads/firefox-downloads/tile_click.wav"; sourceTree = "<group>"; };
 		7B8D1CD12C8E53BA001D2231 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
 		7B8D1CD32C8E548D001D2231 /* AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioManager.swift; sourceTree = "<group>"; };
 		7B8D1CD52C8E8786001D2231 /* GameOverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameOverView.swift; sourceTree = "<group>"; };
@@ -216,6 +215,10 @@
 		7BE831F92CAF69E600161EE6 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		7BF856622D7F918400E9D06C /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
 		7BF856652D7F923A00E9D06C /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
+		A10000022E00000100000001 /* ExtraLifePopupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtraLifePopupView.swift; sourceTree = "<group>"; };
+		A10000042E00000100000001 /* WildcardConfirmationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WildcardConfirmationView.swift; sourceTree = "<group>"; };
+		A10000062E00000100000001 /* WildcardPopupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WildcardPopupView.swift; sourceTree = "<group>"; };
+		A10000082E00000100000001 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -328,7 +331,6 @@
 				7BB39D3C2C953D7C006FE7F8 /* tile_click2.mp3 */,
 				7BB39D3A2C953CA5006FE7F8 /* gameLoop2.mp3 */,
 				7BB39D382C953C8D006FE7F8 /* gameLoop1.mp3 */,
-				7B8D1CCF2C8E4FD9001D2231 /* tile_click.wav */,
 			);
 			path = Sounds;
 			sourceTree = "<group>";
@@ -360,6 +362,7 @@
 				7BF856642D7F91D500E9D06C /* Configuration */,
 				7B22A4F22CB3D94200CB81FF /* Librario.entitlements */,
 				7B5F88742C9C07C00060545C /* Info.plist */,
+				A10000082E00000100000001 /* PrivacyInfo.xcprivacy */,
 				7B8D1CCE2C8E4FC5001D2231 /* Sounds */,
 				7B358FB92C71787C0041FBA9 /* ViewModels */,
 				7BE0CF1F2C6EF71C00B272FE /* Models */,
@@ -404,6 +407,9 @@
 		7B9F77FF2C69A7B5000A3CEE /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				A10000022E00000100000001 /* ExtraLifePopupView.swift */,
+				A10000042E00000100000001 /* WildcardConfirmationView.swift */,
+				A10000062E00000100000001 /* WildcardPopupView.swift */,
 				7B29345D2D80FFEB00390194 /* StoreItemDetailView.swift */,
 				7B676B392D7C5EA900B418BA /* StoreView.swift */,
 				7B3065F02D7A3D550027CF31 /* GameToolBarView.swift */,
@@ -591,22 +597,19 @@
 				7B7822682C9A375F00040F44 /* tile_drop.mp3 in Resources */,
 				7B7822652C9A375F00040F44 /* incorrect_selection.mp3 in Resources */,
 				7B7822872C9A9ACA00040F44 /* valid_words.json in Resources */,
-				7BF856662D7F923A00E9D06C /* Products.storekit in Resources */,
 				7B7822612C9A375F00040F44 /* special_tile_click.mp3 in Resources */,
 				7B78226A2C9A375F00040F44 /* special_tile_valid_word4.mp3 in Resources */,
 				7BB39D3D2C953D7C006FE7F8 /* tile_click2.mp3 in Resources */,
-				7B9F77DD2C69A21F000A3CEE /* Preview Assets.xcassets in Resources */,
 				7B7822672C9A375F00040F44 /* word_submit_swoosh3.mp3 in Resources */,
 				7B7822692C9A375F00040F44 /* word_submit_swoosh.mp3 in Resources */,
-				7B8D1CD02C8E4FD9001D2231 /* tile_click.wav in Resources */,
 				7B78226E2C9A375F00040F44 /* bite_sound.mp3 in Resources */,
 				7B7822642C9A375F00040F44 /* special_tile_valid_word1.mp3 in Resources */,
-				7B358FD62C73D9740041FBA9 /* .gitignore in Resources */,
 				7B7822752C9A43EC00040F44 /* tile_falling.mp3 in Resources */,
 				7B7822622C9A375F00040F44 /* special_tile_valid_word6.mp3 in Resources */,
 				7B7822732C9A3D5C00040F44 /* regular_tile_click.mp3 in Resources */,
 				7B78226B2C9A375F00040F44 /* settings_button.mp3 in Resources */,
 				7B9F77DA2C69A21F000A3CEE /* Assets.xcassets in Resources */,
+				A10000072E00000100000001 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -633,6 +636,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A10000012E00000100000001 /* ExtraLifePopupView.swift in Sources */,
+				A10000032E00000100000001 /* WildcardConfirmationView.swift in Sources */,
+				A10000052E00000100000001 /* WildcardPopupView.swift in Sources */,
 				7B358FC22C72C8630041FBA9 /* GameStatusView.swift in Sources */,
 				7B676B342D7C5E6D00B418BA /* StoreManager.swift in Sources */,
 				7B676B3D2D7C5EE400B418BA /* Inventory.swift in Sources */,
@@ -824,7 +830,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1.0.2;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -854,7 +860,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = Librario/Librario.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_ASSET_PATHS = "";
 				DEVELOPMENT_TEAM = 574355JH3A;
 				ENABLE_PREVIEWS = YES;
@@ -872,7 +878,7 @@
 					"@executable_path/Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 11.0;
-				MARKETING_VERSION = 1.0.3;
+				MARKETING_VERSION = 1.0.4;
 				PRODUCT_BUNDLE_IDENTIFIER = co.frankguglielmo.Librario;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -892,7 +898,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = Librario/Librario.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_ASSET_PATHS = "";
 				DEVELOPMENT_TEAM = 574355JH3A;
 				ENABLE_PREVIEWS = YES;
@@ -910,7 +916,7 @@
 					"@executable_path/Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 11.0;
-				MARKETING_VERSION = 1.0.3;
+				MARKETING_VERSION = 1.0.4;
 				PRODUCT_BUNDLE_IDENTIFIER = co.frankguglielmo.Librario;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";

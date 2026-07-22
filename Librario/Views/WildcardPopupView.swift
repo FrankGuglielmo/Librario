@@ -50,7 +50,7 @@ struct WildcardPopupView: View {
                             // Filter out the current letter
                             ForEach(allLetters.filter { $0 != selectedTile.letter }, id: \.self) { letter in
                                 Button(action: {
-                                    gameManager.selectWildcardLetter(letter: letter)
+                                    _ = gameManager.selectWildcardLetter(letter: letter)
                                 }) {
                                     // Create a tile image with the same type but different letter
                                     Image("\(tileType.rawValue)-tile-\(letter)")
@@ -76,7 +76,7 @@ struct WildcardPopupView: View {
     gameManager.isInWildcardMode = true
     
     // Create a mock tile for preview
-    var tile = Tile(letter: "A", type: .regular, points: 1, position: Position(row: 0, column: 0), isPlaceholder: false)
+    let tile = Tile(letter: "A", type: .regular, points: 1, position: Position(row: 0, column: 0), isPlaceholder: false)
     gameManager.selectedWildcardTile = tile
     
     return WildcardPopupView(gameManager: gameManager)
