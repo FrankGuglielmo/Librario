@@ -799,7 +799,7 @@ struct StoreItemView: View {
                     )
                     .presentationDetents([.height(detentHeight())])
                 }
-                .onChange(of: showingDetail) { isShowing in
+                .onChange(of: showingDetail) { _, isShowing in
                     // Reset the purchasing state when detail view is dismissed
                     if !isShowing {
                         isPurchasing = false

@@ -79,7 +79,7 @@ struct WildcardConfirmationView: View {
     gameManager.isInWildcardMode = true
     
     // Create a mock tile for preview
-    var tile = Tile(letter: "A", type: .regular, points: 1, position: Position(row: 0, column: 0), isPlaceholder: false)
+    let tile = Tile(letter: "A", type: .regular, points: 1, position: Position(row: 0, column: 0), isPlaceholder: false)
     gameManager.selectedWildcardTile = tile
     gameManager.targetWildcardLetter = "B"
     

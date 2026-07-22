@@ -585,7 +585,7 @@ import StoreKit
                     accentColor: currencyType == .coins ? .yellow : .cyan,
                     storeKitProduct: product
                 )
-                
+
                 deliverPurchasedItem(tempItem)
                 print("Transaction completed for product: \(product.id) using temporary item")
             } else if product.id == "WELCOME_PACK" {
@@ -732,7 +732,7 @@ import StoreKit
                 specialOffers[i] = updatedItem
             }
         }
-        
+
         // Save updated special offers
         saveSpecialOffers()
     }
@@ -817,25 +817,20 @@ import StoreKit
     
     // Restore purchases
     func restorePurchases() async -> Bool {
-        do {
-            // Direct StoreKit restore
-            for await result in Transaction.currentEntitlements {
-                if case .verified(let transaction) = result {
-                    // Process the transaction
-                    print("Restored transaction: \(transaction.productID)")
-                    deliverProductContent(transaction.productID)
-                    
-                    // Finish the transaction
-                    await transaction.finish()
-                }
+        // Direct StoreKit restore
+        for await result in Transaction.currentEntitlements {
+            if case .verified(let transaction) = result {
+                // Process the transaction
+                print("Restored transaction: \(transaction.productID)")
+                deliverProductContent(transaction.productID)
+
+                // Finish the transaction
+                await transaction.finish()
             }
-            
-            print("Purchases restored successfully")
-            return true
-        } catch {
-            print("Failed to restore purchases: \(error)")
-            return false
         }
+
+        print("Purchases restored successfully")
+        return true
     }
     
     // Find a store item that matches a StoreKit product

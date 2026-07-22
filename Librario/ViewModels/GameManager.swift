@@ -216,7 +216,7 @@ var targetWildcardLetter: String? = nil
         guard let tile = selectedWildcardTile, let letter = targetWildcardLetter else { return }
         
         changeTileLetter(at: tile.position, to: letter)
-        usePowerup(.wildcard) // Decrement the powerup count
+        _ = usePowerup(.wildcard) // Decrement the powerup count
         exitWildcardMode()
     }
     
@@ -389,7 +389,7 @@ var targetWildcardLetter: String? = nil
      */
     func confirmSwap(from: Position, to: Position) {
         swapTiles(from: from, to: to)
-        usePowerup(.swap) // Decrement the powerup count
+        _ = usePowerup(.swap) // Decrement the powerup count
         exitSwapMode()
     }
 

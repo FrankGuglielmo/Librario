@@ -47,18 +47,18 @@ struct GameGridView: View {
                         // Base tile view
                         TileView(tile: displayTile, tileSize: tileSize) {
                             if gameManager.isInSwapMode {
-                                gameManager.selectTileForSwap(at: tile.position)
+                                _ = gameManager.selectTileForSwap(at: tile.position)
                             } else if gameManager.isInWildcardMode {
-                                gameManager.selectTileForWildcard(at: tile.position)
+                                _ = gameManager.selectTileForWildcard(at: tile.position)
                             } else {
                                 tileManager.toggleTileSelection(at: tile.position)
                             }
                         }
                         .onTapGesture {
                             if gameManager.isInSwapMode {
-                                gameManager.selectTileForSwap(at: tile.position)
+                                _ = gameManager.selectTileForSwap(at: tile.position)
                             } else if gameManager.isInWildcardMode {
-                                gameManager.selectTileForWildcard(at: tile.position)
+                                _ = gameManager.selectTileForWildcard(at: tile.position)
                             } else {
                                 processTileTap(at: tile.position, tile: tile)
                             }
